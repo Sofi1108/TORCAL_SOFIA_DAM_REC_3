@@ -1,0 +1,6 @@
+Nombre BD: torcal-sofia-dam-rec-3
+Motor: PostgreSQL (AWS RDS)
+Puerto: 5432
+
+Endpoint: torcal-sofia-dam-rec-3.cszib1dwozvb.us-east-1.rds.amazonaws.com
+Contraseña: 12345678
