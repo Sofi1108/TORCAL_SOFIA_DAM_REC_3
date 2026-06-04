@@ -24,7 +24,7 @@ public class IncidenteDAOImpl extends AbstractDAO<Incidente>{
     private static final String SQL_UPDATE =
             "UPDATE INCIDENTE " +
                     "SET " +
-                    "CODIGO = ?, " +
+                    "CODIGO_INCIDENTE = ?, " +
                     "TIPO_INCIDENTE = ?, " +
                     "FECHA_DETECCION = ?, " +
                     "SOC_ID = ?, " +
@@ -47,7 +47,7 @@ public class IncidenteDAOImpl extends AbstractDAO<Incidente>{
             motorSQL.getPs().setString(4, i.getEstado());
             motorSQL.getPs().setInt(5, i.getSoc().getId());
             int rows = motorSQL.executeUpdate();
-            System.out.println("MUESTRAS INSERTADAS: " + rows);
+            System.out.println("INCIDENTE INSERTADO: " + rows);
         } catch (Exception e) {
             printError(e);
         } finally {
